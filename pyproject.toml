@@ -5,9 +5,9 @@ version = "1.0.0"
 license = "MIT"
 
 [project.urls]
-Repository = "https://github.com/comfyanonymous/ComfyUI"
+Repository = "https://github.com/TrentHunter82/ComfyUI-FireRedTrent"
 
 [tool.comfy]
-PublisherId = ""
+PublisherId = "flippingsigmas"
 DisplayName = "ComfyUI-FireRedTrent"
 Icon = ""
