@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-firered-trent"
+description = "ComfyUI node pack for FireRed-Image-Edit-1.0: instruction-based image editing, multi-image composition, and text-to-image generation."
+version = "1.0.0"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/comfyanonymous/ComfyUI"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-FireRedTrent"
+Icon = ""
